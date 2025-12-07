@@ -1,0 +1,46 @@
+[
+    {
+        "name": "Shubhankar Singh",
+        "phone": "9310279218",
+        "email": "singhshubhankar91@gmail.com",
+        "father_name": "Mithilesh Singh",
+        "mother_name": "Chhirja Yadav",
+        "dob": "2004-04-26",
+        "semester": 7,
+        "department": "Computer Engineering",
+        "current_address": "Bihar Pune Pune",
+        "permanent_address": "PuneBihar Bihar",
+        "id": 1
+    },
+    {
+        "name": "Hubankar hing",
+        "phone": "7456215648",
+        "email": "jakeperalta.198@gmail.com",
+        "father_name": "Father Singh",
+        "mother_name": "Mother SIngh",
+        "dob": "2017-05-15",
+        "semester": 7,
+        "total_marks": 456,
+        "department": "Computer Engineering",
+        "current_address": "current addreskjfsvidvbiuvfighfioghdfghiudfgfudsgfysdgfyudsgfyuesdgfyusdgyfsgyufudys",
+        "permanent_address": "Current addresss issssssssssssss the same as above you nowddfhghhbfgngf but perma",
+        "grade": "A",
+        "id": 2
+    },
+    {
+        "name": "Database Singh",
+        "phone": "9573645180",
+        "email": "doneprakhar@gmail.com",
+        "father_name": "father singh",
+        "mother_name": "mother kumar",
+        "dob": "2008-01-07",
+        "semester": 7,
+        "total_marks": 457,
+        "department": "Civil Engineering",
+        "current_address": "Curretn sfdsbdhv dfhvbfkjbdfkjvdfkhdfukhbuigfvbfbvhjdfbvkdfbkfbkjdfbvhjdfbv jfhsb",
+        "permanent_address": "Curretn sfdsbdhv dfhvbfkjbdfkjvdfkhdfukhbuigfvbfbvhjdfbvkdfbkfbkjdfbvhjdfbv jfhsb",
+        "grade": "A",
+        "percentile": 96,
+        "id": 3
+    }
+]

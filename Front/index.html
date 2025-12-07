@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🌙 / ☀️ Theme Toggle Button -->
+  <button id="themeToggle" title="Toggle Dark/Light Mode">🌙</button>
+
+  <div class="container">
+    <h1>Student Registration Form</h1>
+    <form id="studentForm">
+      <div class="grid">
+        <label>Full Name
+          <input type="text" id="name" placeholder="Enter full name" required />
+        </label>
+
+        <label>Phone Number
+          <input type="tel" id="phone" placeholder="10-digit number" required />
+        </label>
+
+        <label>Email
+          <input type="email" id="email" placeholder="example@email.com" required />
+        </label>
+
+        <label>Father’s Name
+          <input type="text" id="father" placeholder="Father's name" required />
+        </label>
+
+        <label>Mother’s Name
+          <input type="text" id="mother" placeholder="Mother's name" required />
+        </label>
+
+        <label>Date of Birth
+          <input type="date" id="dob" required />
+        </label>
+
+        <label>Semester
+          <input type="number" id="semester" min="1" max="8" required />
+        </label>
+
+        <!-- 🆕 Total Marks Field -->
+        <label>Total Marks (Max 500)
+          <input type="number" id="totalMarks" placeholder="Enter total marks" min="0" max="500" required />
+        </label>
+
+        <label>Department
+          <select id="department" required>
+            <option value="">-- Select Department --</option>
+            <option>Computer Engineering</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Electrical Engineering</option>
+          </select>
+        </label>
+
+        <label>Current Address
+          <textarea id="currentAddress" rows="2" placeholder="Enter current address" required></textarea>
+        </label>
+
+        <label>Permanent Address
+          <textarea id="permanentAddress" rows="2" placeholder="Enter permanent address" required></textarea>
+        </label>
+      </div>
+
+      <button id="saveBtn" disabled>Save Registration</button>
+      <p id="msg"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
